@@ -1,0 +1,19 @@
+# ОС
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Редакторы / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.bak
+
+# Node (если добавятся инструменты сборки в будущем)
+node_modules/
